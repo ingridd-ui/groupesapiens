@@ -66,7 +66,7 @@ export default function LeGroupePage() {
           <aside className="lg:col-span-4 space-y-6">
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 text-center space-y-4">
               <Image
-                src="/logos/logo-officiel.png"
+                src="/logos/logo-officiel.jpg"
                 alt={`Logo ${SITE_CONFIG.name}`}
                 width={120}
                 height={120}
