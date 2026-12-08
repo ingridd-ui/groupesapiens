@@ -31,7 +31,7 @@ export function SiteHeader() {
           >
             <div className="relative h-13 w-13 shrink-0 rounded-full bg-white p-0.5 ring-1 ring-slate-200 shadow-sm">
               <Image
-                src="/logos/logo-officiel.png"
+                src="/logos/logo-officiel.jpg"
                 alt={`Logo officiel ${SITE_CONFIG.name}`}
                 width={52}
                 height={52}

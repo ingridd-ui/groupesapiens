@@ -78,7 +78,7 @@ export default function HomePage() {
               <div className="rounded-3xl bg-white p-8 shadow-2xl ring-1 ring-white/20 max-w-xs w-full text-center space-y-4">
                 <div className="mx-auto h-40 w-40 relative">
                   <Image
-                    src="/logos/logo-officiel.png"
+                    src="/logos/logo-officiel.jpg"
                     alt={`Logo officiel ${SITE_CONFIG.name} — ${SITE_CONFIG.mottoLogo}`}
                     width={160}
                     height={160}

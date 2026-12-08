@@ -11,7 +11,7 @@ export function SiteFooter() {
             <div className="flex items-center gap-3">
               <div className="h-12 w-12 rounded-full bg-white p-1 shrink-0">
                 <Image
-                  src="/logos/logo-officiel.png"
+                  src="/logos/logo-officiel.jpg"
                   alt={`Logo ${SITE_CONFIG.name}`}
                   width={48}
                   height={48}
