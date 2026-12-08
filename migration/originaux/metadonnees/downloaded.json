@@ -1,0 +1,462 @@
+[
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com",
+    "wbUrl": "https://web.archive.org/web/20130629045020id_/http://groupesapiens.com",
+    "ts": "20130629045020",
+    "file": "originaux/html/accueil__20130629045020.html",
+    "status": "OK",
+    "sha256": "53c9caf592100dd8176b07661974441a009d52561c0c779b70f2e93ffb90f481",
+    "bytes": 25613
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/",
+    "wbUrl": "https://web.archive.org/web/20140517220033id_/http://groupesapiens.com/",
+    "ts": "20140517220033",
+    "file": "originaux/html/accueil__20140517220033.html",
+    "status": "OK",
+    "sha256": "8ac3f3b11adcff893fdfd6e6c4a61eafa0566365091c76be84fc31e6e5d98b0d",
+    "bytes": 13994
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/",
+    "wbUrl": "https://web.archive.org/web/20150308174607id_/http://groupesapiens.com:80/",
+    "ts": "20150308174607",
+    "file": "originaux/html/accueil__20150308174607.html",
+    "status": "OK",
+    "sha256": "489492f896b14a3f055019c2c08e07a129e1ff1cb934c3d31fc351d4d7391a7a",
+    "bytes": 13806
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/",
+    "wbUrl": "https://web.archive.org/web/20180109175657id_/http://groupesapiens.com/",
+    "ts": "20180109175657",
+    "file": "originaux/html/accueil__20180109175657.html",
+    "status": "OK",
+    "sha256": "02eeaba83dc670ce53b617e57e050ac5fa419a801b9612b1c0d2574021f69a8b",
+    "bytes": 13138
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/",
+    "wbUrl": "https://web.archive.org/web/20211205213802id_/http://groupesapiens.com/",
+    "ts": "20211205213802",
+    "file": "originaux/html/accueil__20211205213802.html",
+    "status": "OK",
+    "sha256": "c3ab367929074d4f65ddcac7e9c350438afb0717480005dc20c70d636df9b554",
+    "bytes": 16884
+  },
+  {
+    "type": "text/html",
+    "orig": "https://www.groupesapiens.com/",
+    "wbUrl": "https://web.archive.org/web/20240813202658id_/https://www.groupesapiens.com/",
+    "ts": "20240813202658",
+    "file": "originaux/html/accueil__20240813202658.html",
+    "status": "OK",
+    "sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+    "bytes": 114
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/contact.php",
+    "wbUrl": "https://web.archive.org/web/20150309041324id_/http://groupesapiens.com:80/contact.php",
+    "ts": "20150309041324",
+    "file": "originaux/html/contact.php__20150309041324.html",
+    "status": "OK",
+    "sha256": "f524ea91f645fa94d14cd44a38c7da7168df4d58848650642a2136a94fa51864",
+    "bytes": 11746
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/expertise-et-services.php",
+    "wbUrl": "https://web.archive.org/web/20150309041329id_/http://groupesapiens.com:80/expertise-et-services.php",
+    "ts": "20150309041329",
+    "file": "originaux/html/expertise-et-services.php__20150309041329.html",
+    "status": "OK",
+    "sha256": "e3ef4e883e75004dc2dd52dd636f01b1e761e2f41b67e642900de9575a503f3b",
+    "bytes": 15121
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/expertise-et-services.php",
+    "wbUrl": "https://web.archive.org/web/20180817084130id_/http://groupesapiens.com/expertise-et-services.php",
+    "ts": "20180817084130",
+    "file": "originaux/html/expertise-et-services.php__20180817084130.html",
+    "status": "OK",
+    "sha256": "4fb2910bb2c95dd8c76461b76641dcfce21da2bed52e5fa81de444da4bcd1c68",
+    "bytes": 22556
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/expertise-et-services.php",
+    "wbUrl": "https://web.archive.org/web/20220102175448id_/http://groupesapiens.com/expertise-et-services.php",
+    "ts": "20220102175448",
+    "file": "originaux/html/expertise-et-services.php__20220102175448.html",
+    "status": "OK",
+    "sha256": "e28bb16144c490cbdb8e88883b19ff55351b41cd0aa4212fb1fc936ba43fc09f",
+    "bytes": 17213
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/ilsnousfontconfiance.php",
+    "wbUrl": "https://web.archive.org/web/20220117013507id_/http://groupesapiens.com/ilsnousfontconfiance.php",
+    "ts": "20220117013507",
+    "file": "originaux/html/ilsnousfontconfiance.php__20220117013507.html",
+    "status": "OK",
+    "sha256": "28f19ad830917a4deb0a4fd584e2b559a22ea2a5448e6b7a71719b6d285d9128",
+    "bytes": 17862
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/index.php",
+    "wbUrl": "https://web.archive.org/web/20150309041335id_/http://groupesapiens.com:80/index.php",
+    "ts": "20150309041335",
+    "file": "originaux/html/index.php__20150309041335.html",
+    "status": "OK",
+    "sha256": "489492f896b14a3f055019c2c08e07a129e1ff1cb934c3d31fc351d4d7391a7a",
+    "bytes": 13806
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/index.php/9-actualites-minieres/33-gisement-dor-de-kiaka--un-nouvel-espoir-pour-le-burkina",
+    "wbUrl": "https://web.archive.org/web/20130621073216id_/http://groupesapiens.com:80/index.php/9-actualites-minieres/33-gisement-dor-de-kiaka--un-nouvel-espoir-pour-le-burkina",
+    "ts": "20130621073216",
+    "file": "originaux/html/index.php_9-actualites-minieres_33-gisement-dor-de-kiaka--un-nouvel-espoir-pour-le-burkina__20130621073216.html",
+    "status": "OK",
+    "sha256": "e1dce57582247689d505e0751b7373a4be9fbe1ac502740a162ab2c8b7fe8596",
+    "bytes": 36563
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/principes-et-standards.php",
+    "wbUrl": "https://web.archive.org/web/20150309041248id_/http://groupesapiens.com:80/principes-et-standards.php",
+    "ts": "20150309041248",
+    "file": "originaux/html/principes-et-standards.php__20150309041248.html",
+    "status": "OK",
+    "sha256": "a564bf20231a8842e7cdd79e82b1f7f61ee07b50285ac94e27de2d619d7ab573",
+    "bytes": 11691
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/principes-et-standards.php",
+    "wbUrl": "https://web.archive.org/web/20180817092735id_/http://groupesapiens.com/principes-et-standards.php",
+    "ts": "20180817092735",
+    "file": "originaux/html/principes-et-standards.php__20180817092735.html",
+    "status": "OK",
+    "sha256": "86dcdd6c79f4303904f711225792291a45c6a9e2ff695ff2b94300d09688d9ed",
+    "bytes": 18755
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/qui-sommes-nous.php",
+    "wbUrl": "https://web.archive.org/web/20150309041252id_/http://groupesapiens.com:80/qui-sommes-nous.php",
+    "ts": "20150309041252",
+    "file": "originaux/html/qui-sommes-nous.php__20150309041252.html",
+    "status": "OK",
+    "sha256": "8052f988e223c5a8479708377cfb490faa3a1f3bd77bab00cec1bc1f17d3366a",
+    "bytes": 10878
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/qui-sommes-nous.php",
+    "wbUrl": "https://web.archive.org/web/20180817075441id_/http://groupesapiens.com/qui-sommes-nous.php",
+    "ts": "20180817075441",
+    "file": "originaux/html/qui-sommes-nous.php__20180817075441.html",
+    "status": "OK",
+    "sha256": "157ae0d59769b68fb641b23feb427824bea5474ecc913a9b989324fec27f4eeb",
+    "bytes": 22383
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/qui-sommes-nous.php",
+    "wbUrl": "https://web.archive.org/web/20220113061813id_/http://groupesapiens.com/qui-sommes-nous.php",
+    "ts": "20220113061813",
+    "file": "originaux/html/qui-sommes-nous.php__20220113061813.html",
+    "status": "OK",
+    "sha256": "a2f4ebacf2dc75846f460e1ef3b9a121a93d9d47cee91ed591286a2947034902",
+    "bytes": 10890
+  },
+  {
+    "type": "text/plain",
+    "orig": "http://groupesapiens.com/robots.txt",
+    "wbUrl": "https://web.archive.org/web/20130721184211id_/http://groupesapiens.com/robots.txt",
+    "ts": "20130721184211",
+    "file": "",
+    "status": "ERR: HTTP 404",
+    "sha256": "",
+    "bytes": 0
+  },
+  {
+    "type": "text/plain",
+    "orig": "http://groupesapiens.com/robots.txt",
+    "wbUrl": "https://web.archive.org/web/20141217044846id_/http://groupesapiens.com/robots.txt",
+    "ts": "20141217044846",
+    "file": "originaux/html/robots.txt__20141217044846.html",
+    "status": "OK",
+    "sha256": "32403248dc764535c87140955fc9451f9ebc9702f3e298d1c24fe84e558a53a9",
+    "bytes": 27
+  },
+  {
+    "type": "text/plain",
+    "orig": "http://groupesapiens.com/robots.txt",
+    "wbUrl": "https://web.archive.org/web/20220307125153id_/http://groupesapiens.com/robots.txt",
+    "ts": "20220307125153",
+    "file": "originaux/html/robots.txt__20220307125153.html",
+    "status": "OK",
+    "sha256": "c38aeb0cd4ef5e657973a3e69e5b716ddae28d72f3aaa474b97e24b014c6cfd0",
+    "bytes": 33
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com:80/vision-et-mission.php",
+    "wbUrl": "https://web.archive.org/web/20150308171545id_/http://groupesapiens.com:80/vision-et-mission.php",
+    "ts": "20150308171545",
+    "file": "originaux/html/vision-et-mission.php__20150308171545.html",
+    "status": "OK",
+    "sha256": "18adfdd1e4dceebe4ae0ea939abe2dd577de7ff088f389f554223333507cfa7d",
+    "bytes": 10237
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/vision-et-mission.php",
+    "wbUrl": "https://web.archive.org/web/20180817091953id_/http://groupesapiens.com/vision-et-mission.php",
+    "ts": "20180817091953",
+    "file": "originaux/html/vision-et-mission.php__20180817091953.html",
+    "status": "OK",
+    "sha256": "e28b3be95a3185e5777571618ad60f654514b78a3eb4048171e01d0485846ad8",
+    "bytes": 17670
+  },
+  {
+    "type": "text/html",
+    "orig": "http://groupesapiens.com/vision-et-mission.php",
+    "wbUrl": "https://web.archive.org/web/20220117011807id_/http://groupesapiens.com/vision-et-mission.php",
+    "ts": "20220117011807",
+    "file": "originaux/html/vision-et-mission.php__20220117011807.html",
+    "status": "OK",
+    "sha256": "e2b71ec555a89129efdbc8f649a1b1a3b52579411388422ffb6775d4de129844",
+    "bytes": 11302
+  },
+  {
+    "type": "image/jpeg",
+    "orig": "http://groupesapiens.com/images/demenagement.jpg",
+    "wbUrl": "https://web.archive.org/web/20180110063354id_/http://groupesapiens.com/images/demenagement.jpg",
+    "ts": "20180110063354",
+    "file": "medias/photos/demenagement.jpg",
+    "status": "OK",
+    "sha256": "83a485b6116f0ea3dbbb780bfe694d5607ff9d24f07faf1a8b9e0ec549131bb2",
+    "bytes": 18385
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/img_cart_left.png",
+    "wbUrl": "https://web.archive.org/web/20160609020713id_/http://groupesapiens.com/images/img_cart_left.png",
+    "ts": "20160609020713",
+    "file": "medias/photos/img_cart_left.png",
+    "status": "OK",
+    "sha256": "8ec8d6cd716245874ae0754ef59dc9db66df38c224a5be2c7a5999115686fdc5",
+    "bytes": 449
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/img_cart_right.png",
+    "wbUrl": "https://web.archive.org/web/20190121140332id_/http://groupesapiens.com/images/img_cart_right.png",
+    "ts": "20190121140332",
+    "file": "medias/photos/img_cart_right.png",
+    "status": "OK",
+    "sha256": "5b98a5e9c7aea1ec49bb4d3bd11f5fcb5968ab39f01ef4652e62e414ed6fc3c8",
+    "bytes": 257
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/img_degrade_blue.png",
+    "wbUrl": "https://web.archive.org/web/20180110192801id_/http://groupesapiens.com/images/img_degrade_blue.png",
+    "ts": "20180110192801",
+    "file": "medias/photos/img_degrade_blue.png",
+    "status": "OK",
+    "sha256": "1dd13b99c98cc48c1d11984ca05d4f8f3c3d94a6d098a6be9013d1ca8c87224f",
+    "bytes": 165
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/link-arrow-bg.png",
+    "wbUrl": "https://web.archive.org/web/20160609020524id_/http://groupesapiens.com/images/link-arrow-bg.png",
+    "ts": "20160609020524",
+    "file": "medias/photos/link-arrow-bg.png",
+    "status": "OK",
+    "sha256": "a98e4a910e9a127f3bd0853442f41867e68644f56d97f2354b53afd542de4ee1",
+    "bytes": 319
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/logopng.png",
+    "wbUrl": "https://web.archive.org/web/20180110071926id_/http://groupesapiens.com/images/logopng.png",
+    "ts": "20180110071926",
+    "file": "medias/logos/logopng.png",
+    "status": "OK",
+    "sha256": "3afa72047d51a7d15f264666fa6512fe23896f7c1160e5d9d991f3120f730faa",
+    "bytes": 20915
+  },
+  {
+    "type": "image/jpeg",
+    "orig": "http://groupesapiens.com/images/mamaisonbleuciel.jpg",
+    "wbUrl": "https://web.archive.org/web/20220119123737id_/http://groupesapiens.com/images/mamaisonbleuciel.jpg",
+    "ts": "20220119123737",
+    "file": "medias/photos/mamaisonbleuciel.jpg",
+    "status": "OK",
+    "sha256": "f1104d907521c7ce07fe93b927796e2de082a02a059a7ff890f77bccd63575f4",
+    "bytes": 23950
+  },
+  {
+    "type": "image/jpeg",
+    "orig": "http://groupesapiens.com/images/phishing.jpg",
+    "wbUrl": "https://web.archive.org/web/20180110050619id_/http://groupesapiens.com/images/phishing.jpg",
+    "ts": "20180110050619",
+    "file": "medias/photos/phishing.jpg",
+    "status": "OK",
+    "sha256": "14c4f58eea578b60f8a4493a459e5c73814e3cb915f2bf77cae8b487ee9f3c96",
+    "bytes": 27295
+  },
+  {
+    "type": "image/gif",
+    "orig": "http://groupesapiens.com/images/picto_pdf.gif",
+    "wbUrl": "https://web.archive.org/web/20160413135608id_/http://groupesapiens.com/images/picto_pdf.gif",
+    "ts": "20160413135608",
+    "file": "medias/photos/picto_pdf.gif",
+    "status": "OK",
+    "sha256": "9c01fc15065c845aa83ff149f655ff7dc04855773d02916ce1b90a5834c71ce7",
+    "bytes": 908
+  },
+  {
+    "type": "image/jpeg",
+    "orig": "http://groupesapiens.com/images/ProgCourts_slider.jpg",
+    "wbUrl": "https://web.archive.org/web/20220119123738id_/http://groupesapiens.com/images/ProgCourts_slider.jpg",
+    "ts": "20220119123738",
+    "file": "medias/photos/ProgCourts_slider.jpg",
+    "status": "OK",
+    "sha256": "16f7c4e59c3612a116310f9440ec9de13639571c929da306023165f3aba9570b",
+    "bytes": 12788
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/t1_main_navigation_bg.png",
+    "wbUrl": "https://web.archive.org/web/20180110192849id_/http://groupesapiens.com/images/t1_main_navigation_bg.png",
+    "ts": "20180110192849",
+    "file": "medias/photos/t1_main_navigation_bg.png",
+    "status": "OK",
+    "sha256": "b6f83a09914643be85be2c27e5c3ed747106ae7f9dee5228cd0fb5f506a7b01a",
+    "bytes": 1776
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/t1_main_navigation_separator.png",
+    "wbUrl": "https://web.archive.org/web/20180110200304id_/http://groupesapiens.com/images/t1_main_navigation_separator.png",
+    "ts": "20180110200304",
+    "file": "medias/photos/t1_main_navigation_separator.png",
+    "status": "OK",
+    "sha256": "ffd9c8acf9a3c6a013b5b5773ed092f68ad283b838c0f38393b3cab07dd2928e",
+    "bytes": 272
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/t1_main_navigation_special_bg.png",
+    "wbUrl": "https://web.archive.org/web/20180110205228id_/http://groupesapiens.com/images/t1_main_navigation_special_bg.png",
+    "ts": "20180110205228",
+    "file": "medias/photos/t1_main_navigation_special_bg.png",
+    "status": "OK",
+    "sha256": "abde7f59a35af5bd724f6f82571dba990d20a3e5695f3f4372cdb3c83a0d517e",
+    "bytes": 1792
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/t1_toolbar_imprimer.png",
+    "wbUrl": "https://web.archive.org/web/20160609020441id_/http://groupesapiens.com/images/t1_toolbar_imprimer.png",
+    "ts": "20160609020441",
+    "file": "medias/photos/t1_toolbar_imprimer.png",
+    "status": "OK",
+    "sha256": "d2b0d25eb283d9cc0408d2f565542116117da1a9c384f8f7b28d4a201b0d9309",
+    "bytes": 949
+  },
+  {
+    "type": "image/png",
+    "orig": "http://groupesapiens.com/images/textepng.png",
+    "wbUrl": "https://web.archive.org/web/20220115145840id_/http://groupesapiens.com/images/textepng.png",
+    "ts": "20220115145840",
+    "file": "medias/logos/textepng.png",
+    "status": "OK",
+    "sha256": "88a7b53eed02bb8525ebab95150114b2fef61088950d0906d916a2b3d566bdf8",
+    "bytes": 12535
+  },
+  {
+    "type": "application/pdf",
+    "orig": "http://groupesapiens.com/fichiers/e3plus-pg-full-french.pdf",
+    "wbUrl": "https://web.archive.org/web/20160419014933id_/http://groupesapiens.com/fichiers/e3plus-pg-full-french.pdf",
+    "ts": "20160419014933",
+    "file": "medias/documents/e3plus-pg-full-french.pdf",
+    "status": "OK",
+    "sha256": "b53cf2a73989c5c03395a738b80c31e64f74337804539e71644cc8ec920d10e9",
+    "bytes": 515852
+  },
+  {
+    "type": "application/pdf",
+    "orig": "http://groupesapiens.com/fichiers/ICMM.pdf",
+    "wbUrl": "https://web.archive.org/web/20160419001214id_/http://groupesapiens.com/fichiers/ICMM.pdf",
+    "ts": "20160419001214",
+    "file": "medias/documents/ICMM.pdf",
+    "status": "OK",
+    "sha256": "335dd51789b39066aa10f5d7e97b42d311dbeb0197ffead2f2a7b5842ccff1bd",
+    "bytes": 154289
+  },
+  {
+    "type": "application/pdf",
+    "orig": "http://groupesapiens.com/fichiers/IFC_Fr.pdf",
+    "wbUrl": "https://web.archive.org/web/20160419012157id_/http://groupesapiens.com/fichiers/IFC_Fr.pdf",
+    "ts": "20160419012157",
+    "file": "medias/documents/IFC_Fr.pdf",
+    "status": "OK",
+    "sha256": "cb1ce34f411986d3a803d27ca5ac3b5d26bb594fd9f878896f39c02d088cf429",
+    "bytes": 135908
+  },
+  {
+    "type": "application/pdf",
+    "orig": "http://groupesapiens.com/fichiers/MiniGuide8KIMBERLEY.pdf",
+    "wbUrl": "https://web.archive.org/web/20160419003151id_/http://groupesapiens.com/fichiers/MiniGuide8KIMBERLEY.pdf",
+    "ts": "20160419003151",
+    "file": "medias/documents/MiniGuide8KIMBERLEY.pdf",
+    "status": "OK",
+    "sha256": "ef3dd5f161a2d79bbff7ac40e74476fca98636d890c63c6f6639af94e4b7f1a2",
+    "bytes": 71352
+  },
+  {
+    "type": "application/pdf",
+    "orig": "http://groupesapiens.com/fichiers/principe_equateur.pdf",
+    "wbUrl": "https://web.archive.org/web/20160419062009id_/http://groupesapiens.com/fichiers/principe_equateur.pdf",
+    "ts": "20160419062009",
+    "file": "medias/documents/principe_equateur.pdf",
+    "status": "OK",
+    "sha256": "e639271803fa47662b8e6595ddc50c9a5cfa0b6cee31ecff5ddb63f8644dade4",
+    "bytes": 515530
+  },
+  {
+    "type": "application/pdf",
+    "orig": "http://groupesapiens.com/fichiers/principes_0CDE.pdf",
+    "wbUrl": "https://web.archive.org/web/20160419061950id_/http://groupesapiens.com/fichiers/principes_0CDE.pdf",
+    "ts": "20160419061950",
+    "file": "medias/documents/principes_0CDE.pdf",
+    "status": "OK",
+    "sha256": "959ac2cfb59dbf74ccef8832a57a642314b33ff92849355c8cb849383ff341b4",
+    "bytes": 613955
+  },
+  {
+    "type": "application/pdf",
+    "orig": "http://groupesapiens.com/fichiers/principes_volontaires_francais.pdf",
+    "wbUrl": "https://web.archive.org/web/20160418235924id_/http://groupesapiens.com/fichiers/principes_volontaires_francais.pdf",
+    "ts": "20160418235924",
+    "file": "medias/documents/principes_volontaires_francais.pdf",
+    "status": "OK",
+    "sha256": "ef9fb3e74361e3757f1e7b18166d75a10a6562471a819fe83c431909933d051c",
+    "bytes": 42953
+  }
+]

@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Georgia", "Cambria", "Times New Roman", serif;
+  --sapiens-navy: #0b1f3a;
+  --sapiens-navy-light: #153159;
+  --sapiens-blue: #1d70b8;
+  --sapiens-gold: #d99b16;
+  --sapiens-gold-soft: #fef7e6;
+  --sapiens-bg: #f8fafc;
+  --sapiens-ink: #0f172a;
+  --sapiens-muted: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--sapiens-ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2,
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+/* WCAG 2.2 AA accessible focus ring */
+:focus-visible {
+  outline: 3px solid var(--sapiens-gold);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--sapiens-navy);
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  border-radius: 0.5rem;
+}

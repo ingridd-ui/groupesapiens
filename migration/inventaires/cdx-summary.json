@@ -1,0 +1,562 @@
+[
+  {
+    "norm": "https://groupesapiens.com",
+    "count": 1,
+    "firstTs": "20130629045020",
+    "lastTs": "20130629045020",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com"
+  },
+  {
+    "norm": "https://groupesapiens.com/",
+    "count": 8,
+    "firstTs": "20140517220033",
+    "lastTs": "20240813202658",
+    "mime": "text/html",
+    "sampleOrig": "https://www.groupesapiens.com/"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/",
+    "count": 5,
+    "firstTs": "20150308174607",
+    "lastTs": "20180715001114",
+    "mime": "text/html",
+    "sampleOrig": "http://www.groupesapiens.com:80/"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/contact.php",
+    "count": 1,
+    "firstTs": "20150309041324",
+    "lastTs": "20150309041324",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com:80/contact.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/contact.php",
+    "count": 1,
+    "firstTs": "20160115165319",
+    "lastTs": "20160115165319",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com/contact.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/block_coveflow_T1P1_T1P2.css",
+    "count": 5,
+    "firstTs": "20140520132102",
+    "lastTs": "20220108092414",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/block_coveflow_T1P1_T1P2.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/formulaire.css",
+    "count": 1,
+    "firstTs": "20160413090244",
+    "lastTs": "20160413090244",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/formulaire.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/jquery.fancybox.css",
+    "count": 5,
+    "firstTs": "20140520122339",
+    "lastTs": "20220102175447",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/jquery.fancybox.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/page_formulaires.css",
+    "count": 1,
+    "firstTs": "20160413124935",
+    "lastTs": "20160413124935",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/page_formulaires.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/page_T1P1.css",
+    "count": 4,
+    "firstTs": "20140520160718",
+    "lastTs": "20220103112722",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/page_T1P1.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/page_T1P1_print.css",
+    "count": 5,
+    "firstTs": "20140520144953",
+    "lastTs": "20220108092414",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/page_T1P1_print.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/page_T1P3.css",
+    "count": 1,
+    "firstTs": "20160413090535",
+    "lastTs": "20160413090535",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/page_T1P3.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/page_T1P3M1.css",
+    "count": 1,
+    "firstTs": "20160413100509",
+    "lastTs": "20160413100509",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/page_T1P3M1.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/page_T1P3M1_print.css",
+    "count": 1,
+    "firstTs": "20160413152652",
+    "lastTs": "20160413152652",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/page_T1P3M1_print.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/site_blocsModulaires.css",
+    "count": 4,
+    "firstTs": "20140520154534",
+    "lastTs": "20220113061812",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/site_blocsModulaires.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/style.css",
+    "count": 3,
+    "firstTs": "20140520144129",
+    "lastTs": "20180110063456",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/style.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/template_T1_print.css",
+    "count": 3,
+    "firstTs": "20140520142955",
+    "lastTs": "20180110063101",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/template_T1_print.css"
+  },
+  {
+    "norm": "https://groupesapiens.com/css/template_tools.css",
+    "count": 4,
+    "firstTs": "20140520121758",
+    "lastTs": "20180110053312",
+    "mime": "text/css",
+    "sampleOrig": "http://groupesapiens.com/css/template_tools.css"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/expertise-et-services.php",
+    "count": 1,
+    "firstTs": "20150309041329",
+    "lastTs": "20150309041329",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com:80/expertise-et-services.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/expertise-et-services.php",
+    "count": 5,
+    "firstTs": "20160116015046",
+    "lastTs": "20220117002950",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com/expertise-et-services.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/fichiers/e3plus-pg-full-french.pdf",
+    "count": 1,
+    "firstTs": "20160419014933",
+    "lastTs": "20160419014933",
+    "mime": "application/pdf",
+    "sampleOrig": "http://groupesapiens.com/fichiers/e3plus-pg-full-french.pdf"
+  },
+  {
+    "norm": "https://groupesapiens.com/fichiers/ICMM.pdf",
+    "count": 1,
+    "firstTs": "20160419001214",
+    "lastTs": "20160419001214",
+    "mime": "application/pdf",
+    "sampleOrig": "http://groupesapiens.com/fichiers/ICMM.pdf"
+  },
+  {
+    "norm": "https://groupesapiens.com/fichiers/IFC_Fr.pdf",
+    "count": 1,
+    "firstTs": "20160419012157",
+    "lastTs": "20160419012157",
+    "mime": "application/pdf",
+    "sampleOrig": "http://groupesapiens.com/fichiers/IFC_Fr.pdf"
+  },
+  {
+    "norm": "https://groupesapiens.com/fichiers/MiniGuide8KIMBERLEY.pdf",
+    "count": 1,
+    "firstTs": "20160419003151",
+    "lastTs": "20160419003151",
+    "mime": "application/pdf",
+    "sampleOrig": "http://groupesapiens.com/fichiers/MiniGuide8KIMBERLEY.pdf"
+  },
+  {
+    "norm": "https://groupesapiens.com/fichiers/principe_equateur.pdf",
+    "count": 1,
+    "firstTs": "20160419062009",
+    "lastTs": "20160419062009",
+    "mime": "application/pdf",
+    "sampleOrig": "http://groupesapiens.com/fichiers/principe_equateur.pdf"
+  },
+  {
+    "norm": "https://groupesapiens.com/fichiers/principes_0CDE.pdf",
+    "count": 1,
+    "firstTs": "20160419061950",
+    "lastTs": "20160419061950",
+    "mime": "application/pdf",
+    "sampleOrig": "http://groupesapiens.com/fichiers/principes_0CDE.pdf"
+  },
+  {
+    "norm": "https://groupesapiens.com/fichiers/principes_volontaires_francais.pdf",
+    "count": 1,
+    "firstTs": "20160418235924",
+    "lastTs": "20160418235924",
+    "mime": "application/pdf",
+    "sampleOrig": "http://groupesapiens.com/fichiers/principes_volontaires_francais.pdf"
+  },
+  {
+    "norm": "https://groupesapiens.com/ilsnousfontconfiance.php",
+    "count": 2,
+    "firstTs": "20220117013507",
+    "lastTs": "20220201071440",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com/ilsnousfontconfiance.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/demenagement.jpg",
+    "count": 4,
+    "firstTs": "20140520143749",
+    "lastTs": "20180110063354",
+    "mime": "image/jpeg",
+    "sampleOrig": "http://groupesapiens.com/images/demenagement.jpg"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/img_cart_left.png",
+    "count": 1,
+    "firstTs": "20160609020713",
+    "lastTs": "20160609020713",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/img_cart_left.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/img_cart_right.png",
+    "count": 1,
+    "firstTs": "20190121140332",
+    "lastTs": "20190121140332",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/img_cart_right.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/img_degrade_blue.png",
+    "count": 2,
+    "firstTs": "20140531115032",
+    "lastTs": "20180110192801",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/img_degrade_blue.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/link-arrow-bg.png",
+    "count": 1,
+    "firstTs": "20160609020524",
+    "lastTs": "20160609020524",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/link-arrow-bg.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/logopng.png",
+    "count": 3,
+    "firstTs": "20140520163253",
+    "lastTs": "20180110071926",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/logopng.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/mamaisonbleuciel.jpg",
+    "count": 5,
+    "firstTs": "20140520161955",
+    "lastTs": "20220119123737",
+    "mime": "image/jpeg",
+    "sampleOrig": "http://groupesapiens.com/images/mamaisonbleuciel.jpg"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/phishing.jpg",
+    "count": 4,
+    "firstTs": "20140520112525",
+    "lastTs": "20180110050619",
+    "mime": "image/jpeg",
+    "sampleOrig": "http://groupesapiens.com/images/phishing.jpg"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/picto_pdf.gif",
+    "count": 1,
+    "firstTs": "20160413135608",
+    "lastTs": "20160413135608",
+    "mime": "image/gif",
+    "sampleOrig": "http://groupesapiens.com/images/picto_pdf.gif"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/ProgCourts_slider.jpg",
+    "count": 5,
+    "firstTs": "20140520155233",
+    "lastTs": "20220119123738",
+    "mime": "image/jpeg",
+    "sampleOrig": "http://groupesapiens.com/images/ProgCourts_slider.jpg"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/t1_main_navigation_bg.png",
+    "count": 2,
+    "firstTs": "20140531115040",
+    "lastTs": "20180110192849",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/t1_main_navigation_bg.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/t1_main_navigation_separator.png",
+    "count": 2,
+    "firstTs": "20140531115459",
+    "lastTs": "20180110200304",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/t1_main_navigation_separator.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/t1_main_navigation_special_bg.png",
+    "count": 2,
+    "firstTs": "20140531120035",
+    "lastTs": "20180110205228",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/t1_main_navigation_special_bg.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/t1_toolbar_imprimer.png",
+    "count": 1,
+    "firstTs": "20160609020441",
+    "lastTs": "20160609020441",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/t1_toolbar_imprimer.png"
+  },
+  {
+    "norm": "https://groupesapiens.com/images/textepng.png",
+    "count": 5,
+    "firstTs": "20140520124640",
+    "lastTs": "20220115145840",
+    "mime": "image/png",
+    "sampleOrig": "http://groupesapiens.com/images/textepng.png"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/index.php",
+    "count": 1,
+    "firstTs": "20150309041335",
+    "lastTs": "20150309041335",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com:80/index.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/index.php",
+    "count": 1,
+    "firstTs": "20160115225707",
+    "lastTs": "20160115225707",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com/index.php"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/index.php/9-actualites-minieres/33-gisement-dor-de-kiaka--un-nouvel-espoir-pour-le-burkina",
+    "count": 1,
+    "firstTs": "20130621073216",
+    "lastTs": "20130621073216",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com:80/index.php/9-actualites-minieres/33-gisement-dor-de-kiaka--un-nouvel-espoir-pour-le-burkina"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/AC_RunActiveContent.js",
+    "count": 4,
+    "firstTs": "20140520122127",
+    "lastTs": "20180110053437",
+    "mime": "application/javascript",
+    "sampleOrig": "http://groupesapiens.com/js/AC_RunActiveContent.js"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/block_coverflow_T1P1_T1P2.js",
+    "count": 4,
+    "firstTs": "20140520150412",
+    "lastTs": "20180110064333",
+    "mime": "application/javascript",
+    "sampleOrig": "http://groupesapiens.com/js/block_coverflow_T1P1_T1P2.js"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/custom.edf.js",
+    "count": 5,
+    "firstTs": "20140520153841",
+    "lastTs": "20220119155708",
+    "mime": "application/javascript",
+    "sampleOrig": "http://groupesapiens.com/js/custom.edf.js"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/jquery.full.edf.js",
+    "count": 4,
+    "firstTs": "20140520154947",
+    "lastTs": "20180110070026",
+    "mime": "application/javascript",
+    "sampleOrig": "http://groupesapiens.com/js/jquery.full.edf.js"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/page_T1P3.js",
+    "count": 1,
+    "firstTs": "20160413091238",
+    "lastTs": "20160413091238",
+    "mime": "application/x-javascript",
+    "sampleOrig": "http://groupesapiens.com/js/page_T1P3.js"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/pageToolsBar.js",
+    "count": 1,
+    "firstTs": "20160413101439",
+    "lastTs": "20160413101439",
+    "mime": "application/x-javascript",
+    "sampleOrig": "http://groupesapiens.com/js/pageToolsBar.js"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/site_blocsModulaires.js",
+    "count": 4,
+    "firstTs": "20140520130727",
+    "lastTs": "20180110055601",
+    "mime": "application/javascript",
+    "sampleOrig": "http://groupesapiens.com/js/site_blocsModulaires.js"
+  },
+  {
+    "norm": "https://groupesapiens.com/js/t1p3_nav_3.js",
+    "count": 1,
+    "firstTs": "20160413161429",
+    "lastTs": "20160413161429",
+    "mime": "application/x-javascript",
+    "sampleOrig": "http://groupesapiens.com/js/t1p3_nav_3.js"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/principes-et-standards.php",
+    "count": 1,
+    "firstTs": "20150309041248",
+    "lastTs": "20150309041248",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com:80/principes-et-standards.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/principes-et-standards.php",
+    "count": 3,
+    "firstTs": "20160116095545",
+    "lastTs": "20191018112726",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com/principes-et-standards.php"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/qui-sommes-nous.php",
+    "count": 1,
+    "firstTs": "20150309041252",
+    "lastTs": "20150309041252",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com:80/qui-sommes-nous.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/qui-sommes-nous.php",
+    "count": 5,
+    "firstTs": "20160115173756",
+    "lastTs": "20220117021306",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com/qui-sommes-nous.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/robots.txt",
+    "count": 4,
+    "firstTs": "20130721184211",
+    "lastTs": "20220307125153",
+    "mime": "text/plain",
+    "sampleOrig": "http://groupesapiens.com/robots.txt"
+  },
+  {
+    "norm": "https://groupesapiens.com:80/vision-et-mission.php",
+    "count": 3,
+    "firstTs": "20150308171545",
+    "lastTs": "20150508183319",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com:80/vision-et-mission.php"
+  },
+  {
+    "norm": "https://groupesapiens.com/vision-et-mission.php",
+    "count": 5,
+    "firstTs": "20160116082712",
+    "lastTs": "20220131041538",
+    "mime": "text/html",
+    "sampleOrig": "http://groupesapiens.com/vision-et-mission.php"
+  },
+  {
+    "norm": "https://cpanel.groupesapiens.com/",
+    "count": 2,
+    "firstTs": "20240109155820",
+    "lastTs": "20250312160315",
+    "mime": "text/html",
+    "sampleOrig": "http://cpanel.groupesapiens.com/"
+  },
+  {
+    "norm": "https://cpanel.groupesapiens.com/cPanel_magic_revision_1610662314/unprotected/cpanel/images/cpanel-logo.svg",
+    "count": 2,
+    "firstTs": "20240109155837",
+    "lastTs": "20250312160315",
+    "mime": "image/svg+xml",
+    "sampleOrig": "http://cpanel.groupesapiens.com/cPanel_magic_revision_1610662314/unprotected/cpanel/images/cpanel-logo.svg"
+  },
+  {
+    "norm": "https://cpanel.groupesapiens.com/cPanel_magic_revision_1610663120/unprotected/cpanel/style_v2_optimized.css",
+    "count": 2,
+    "firstTs": "20240109155837",
+    "lastTs": "20250312160315",
+    "mime": "text/css",
+    "sampleOrig": "http://cpanel.groupesapiens.com/cPanel_magic_revision_1610663120/unprotected/cpanel/style_v2_optimized.css"
+  },
+  {
+    "norm": "https://cpanel.groupesapiens.com/cPanel_magic_revision_1648610195/unprotected/cpanel/fonts/open_sans/open_sans.min.css",
+    "count": 2,
+    "firstTs": "20240109155837",
+    "lastTs": "20250312160315",
+    "mime": "text/css",
+    "sampleOrig": "http://cpanel.groupesapiens.com/cPanel_magic_revision_1648610195/unprotected/cpanel/fonts/open_sans/open_sans.min.css"
+  },
+  {
+    "norm": "https://mail.groupesapiens.com/",
+    "count": 1,
+    "firstTs": "20240109155758",
+    "lastTs": "20240109155758",
+    "mime": "text/html",
+    "sampleOrig": "http://mail.groupesapiens.com/"
+  },
+  {
+    "norm": "https://webmail.groupesapiens.com/",
+    "count": 2,
+    "firstTs": "20240109155730",
+    "lastTs": "20250312160315",
+    "mime": "text/html",
+    "sampleOrig": "http://webmail.groupesapiens.com/"
+  },
+  {
+    "norm": "https://webmail.groupesapiens.com/cPanel_magic_revision_1610662314/unprotected/cpanel/images/webmail-logo.svg",
+    "count": 1,
+    "firstTs": "20240109155733",
+    "lastTs": "20240109155733",
+    "mime": "image/svg+xml",
+    "sampleOrig": "http://webmail.groupesapiens.com/cPanel_magic_revision_1610662314/unprotected/cpanel/images/webmail-logo.svg"
+  },
+  {
+    "norm": "https://webmail.groupesapiens.com/cPanel_magic_revision_1610663120/unprotected/cpanel/style_v2_optimized.css",
+    "count": 1,
+    "firstTs": "20240109155733",
+    "lastTs": "20240109155733",
+    "mime": "text/css",
+    "sampleOrig": "http://webmail.groupesapiens.com/cPanel_magic_revision_1610663120/unprotected/cpanel/style_v2_optimized.css"
+  },
+  {
+    "norm": "https://webmail.groupesapiens.com/cPanel_magic_revision_1648610195/unprotected/cpanel/fonts/open_sans/open_sans.min.css",
+    "count": 1,
+    "firstTs": "20240109155733",
+    "lastTs": "20240109155733",
+    "mime": "text/css",
+    "sampleOrig": "http://webmail.groupesapiens.com/cPanel_magic_revision_1648610195/unprotected/cpanel/fonts/open_sans/open_sans.min.css"
+  }
+]

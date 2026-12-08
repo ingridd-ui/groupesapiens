@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://groupesapiens.com/",
+    "status": 403,
+    "location": null,
+    "server": "Apache",
+    "len": 358,
+    "title": "403 Forbidden",
+    "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<p>Additionally, a 403 Forbidden\nerror was encountered while trying to use a"
+  },
+  {
+    "url": "https://www.groupesapiens.com/",
+    "status": 403,
+    "location": null,
+    "server": "Apache",
+    "len": 358,
+    "title": "403 Forbidden",
+    "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<p>Additionally, a 403 Forbidden\nerror was encountered while trying to use a"
+  },
+  {
+    "url": "http://groupesapiens.com/",
+    "status": 403,
+    "location": null,
+    "server": "Apache",
+    "len": 358,
+    "title": "403 Forbidden",
+    "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<p>Additionally, a 403 Forbidden\nerror was encountered while trying to use a"
+  },
+  {
+    "url": "http://www.groupesapiens.com/",
+    "status": 403,
+    "location": null,
+    "server": "Apache",
+    "len": 358,
+    "title": "403 Forbidden",
+    "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<p>Additionally, a 403 Forbidden\nerror was encountered while trying to use a"
+  }
+]
